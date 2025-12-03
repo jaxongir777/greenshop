@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" data-aos="fade-down">
+        <div class="container header-container">
+            <img src="./images/Logo (2).svg" alt="Logo">
+            <ul class="header-list">
+                <li class="header-item"><a href="./index.html">Home</a></li>
+                <li class="header-item"><a href="./shop.html">Shop</a></li>
+                <li class="header-item"><a href="#">Plant Care</a></li>
+                <li class="header-item"><a href="#">Blogs</a></li>
+            </ul>
+            <ul class="header-list1">
+                <li><a class="fa fa-search" href="#"></a></li>
+                <li><a class="fa-solid fa-cart-shopping" href="#"></a></li>
+                <li><button class="header-btn"><a class="header-link" href="#">Login</a></button></li>
+            </ul>
+            <div class="burger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-container">
+                <ul class="hero-list">
+                    <li class="hero-item" data-aos="fade-up">
+                        <h1 class="hero-title">Let’s Make a
+                            Better <span class="span">Planet</span>
+                        </h1>
+                        <p class="hero-text">We are an online plant shop offering a wide range of cheap and trendy
+                            plants. Use our plants to create a unique Urban Jungle. Order your favorite plants!</p>
+                        <button class="hero-btn"><a class="hero-link" href="#">SHOP NOW</a></button>
+                    </li>
+                    <li class="hero-image" data-aos="zoom-in">
+                        <img id="hero-img"
+                            src="https://avatars.mds.yandex.net/i?id=6c278741f50a2ab1f093716bf09cf3c95500c187-5869156-images-thumbs&n=13"
+                            alt="Hero">
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="shop-wrapper">
+        <div class="container shop-container">
+
+            <!-- === SIDEBAR === -->
+            <aside class="shop-sidebar" data-aos="fade-right">
+                <h3 class="sidebar-title">Categories</h3>
+                <ul class="sidebar-list">
+                    <li class="sidebar-item active" data-cat="all">All Plants <span class="count">(33)</span></li>
+                    <li class="sidebar-item" data-cat="house">House Plants <span class="count">(12)</span></li>
+                    <li class="sidebar-item" data-cat="potter">Potter Plants <span class="count">(12)</span></li>
+                    <li class="sidebar-item" data-cat="seeds">Seeds <span class="count">(65)</span></li>
+                    <li class="sidebar-item" data-cat="small">Small Plants <span class="count">(39)</span></li>
+                </ul>
+
+                <h3 class="sidebar-title">Price Range</h3>
+                <input type="range" id="priceRange" min="0" max="300" value="300">
+                <p class="price-text">Price: <span id="priceValue">$300</span></p>
+                <button id="priceFilter" class="header-btn">Filter</button>
+
+                <h3 class="sidebar-title">Size</h3>
+                <ul class="sidebar-list">
+                    <li class="sidebar-item" data-size="small">Small (119)</li>
+                    <li class="sidebar-item" data-size="medium">Medium (86)</li>
+                    <li class="sidebar-item" data-size="large">Large (78)</li>
+                </ul>
+
+                <div class="promo-box">
+                    <img src="./images/promo.svg" alt="promo">
+                </div>
+            </aside>
+
+            <!-- === PRODUCTS AREA === -->
+            <div class="shop-grid-area" data-aos="fade-up">
+
+                <div class="shop-topbar">
+                    <ul class="shop-tabs">
+                        <li class="shop-tab active" data-cat="all">All Plants</li>
+                        <li class="shop-tab" data-cat="new">New Arrivals</li>
+                        <li class="shop-tab" data-cat="sale">Sale</li>
+                    </ul>
+
+                    <div class="sort-area">
+                        <label>Sort by:</label>
+                        <select id="sortSelect">
+                            <option value="default">Default</option>
+                            <option value="low">Price low → high</option>
+                            <option value="high">Price high → low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="shop-products" class="shop-products"></div>
+
+                <div class="shop-pagination">
+                    <button class="shop-page-btn active">1</button>
+                    <button class="shop-page-btn">2</button>
+                    <button class="shop-page-btn">3</button>
+                    <button class="shop-page-btn">»</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <main class="main">
+        <div class="container">
+            <div class="main-container">
+                <ul class="main-list">
+
+                    <li class="main-item" data-aos="fade-right" data-aos-delay="100">
+                        <img src="./images/image 7.png" alt="">
+                        <div class="main-box">
+                            <h2 class="main-title">Summer cactus & succulents</h2>
+                            <p class="main-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat
+                                officia facilis nihil.</p>
+                            <button class="main-btn"><a class="main-link" href="#">Find more</a></button>
+                        </div>
+                    </li>
+
+                    <li class="main-item" data-aos="fade-left" data-aos-delay="200">
+                        <img src="./images/image 2.png" alt="">
+                        <div class="main-box">
+                            <h2 class="main-title">Summer cactus & succulents</h2>
+                            <p class="main-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat
+                                officia facilis nihil.</p>
+                            <button class="main-btn"><a class="main-link" href="#">Find more</a></button>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </main>
+    <article class="article">
+        <div class="container article-container">
+            <h3 class="article-title-name" data-aos="fade-down">Latest Articles</h3>
+            <p class="article-text-name" data-aos="fade-down" data-aos-delay="100">
+                We are an online plant shop offering a wide range of cheap and trendy plants.
+            </p>
+            <ul class="article-list" id="article-list">
+                <li class="article-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="./images/01.svg" alt="">
+                    <div class="article-box">
+                        <h3 class="article-title">Cactus & Succulent Care Tips</h3>
+                        <p class="article-text">
+                            Cacti are succulents are easy care plants for any home or patio.
+                        </p>
+                    </div>
+                </li>
+                <li class="article-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="./images/02.svg" alt="">
+                    <div class="article-box">
+                        <h3 class="article-title">Indoor Plant Watering Guide</h3>
+                        <p class="article-text">
+                            Learn the best watering techniques to keep your indoor plants healthy.
+                        </p>
+                    </div>
+                </li>
+                <li class="article-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="./images/03.svg" alt="">
+                    <div class="article-box">
+                        <h3 class="article-title">Choosing the Right Soil</h3>
+                        <p class="article-text">
+                            Find out which soil types are best for your plants’ growth and health.
+                        </p>
+                    </div>
+                </li>
+                <li class="article-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="./images/04.svg" alt="">
+                    <div class="article-box">
+                        <h3 class="article-title">Plant Lighting Tips</h3>
+                        <p class="article-text">
+                            Ensure your plants get the right amount of light for optimal growth.
+                        </p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </article>
+    <footer class="footer">
+
+        <!-- === TOP FEATURES === -->
+        <div class="container footer-top" data-aos="fade-up">
+            <div class="ft-item">
+                <img src="./images/icon1.svg" alt="">
+                <h3>Garden Care</h3>
+                <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+            </div>
+
+            <div class="ft-item">
+                <img src="./images/icon2.svg" alt="">
+                <h3>Plant Renovation</h3>
+                <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+            </div>
+
+            <div class="ft-item">
+                <img src="./images/icon3.svg" alt="">
+                <h3>Watering Graden</h3>
+                <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+            </div>
+
+            <div class="ft-news">
+                <h3>Would you like to join newsletters?</h3>
+                <div class="news-input">
+                    <input type="email" placeholder="enter your email address...">
+                    <button>Join</button>
+                </div>
+                <p class="news-text">
+                    We offer a wide range of houseplants and accessories shipped directly from our (green)house to
+                    yours!
+                </p>
+            </div>
+        </div>
+
+        <!-- === FULL WIDTH GREEN ZONE === -->
+        <div class="footer-green">
+            <div class="container footer-middle" data-aos="fade-up">
+                <div class="mid-item">
+                    <img src="./images/Logo-big.svg" alt="">
+                </div>
+
+                <div class="mid-item">
+                    <p>70 West Buckingham Ave.<br>Farmingdale, NY 11735</p>
+                </div>
+
+                <div class="mid-item">
+                    <p>contact@greenshop.com</p>
+                </div>
+
+                <div class="mid-item">
+                    <p>+88 01911 717 490</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- === BOTTOM FOOTER === -->
+        <div class="container footer-bottom" data-aos="fade-up">
+
+            <div class="col">
+                <h4>My Account</h4>
+                <a href="#">My Account</a>
+                <a href="#">Our stores</a>
+                <a href="#">Contact us</a>
+                <a href="#">Career</a>
+                <a href="#">Specials</a>
+            </div>
+
+            <div class="col">
+                <h4>Help & Guide</h4>
+                <a href="#">Help Center</a>
+                <a href="#">How to Buy</a>
+                <a href="#">Shipping & Delivery</a>
+                <a href="#">Product Policy</a>
+                <a href="#">How to Return</a>
+            </div>
+
+            <div class="col">
+                <h4>Categories</h4>
+                <a href="#">House Plants</a>
+                <a href="#">Potter Plants</a>
+                <a href="#">Seeds</a>
+                <a href="#">Small Plants</a>
+                <a href="#">Accessories</a>
+            </div>
+
+            <div class="col">
+                <h4>Social Media</h4>
+                <div class="socials">
+                    <span>📘</span>
+                    <span>📸</span>
+                    <span>🐦</span>
+                    <span>💼</span>
+                    <span>▶️</span>
+                </div>
+
+                <h4 class="pay-title">We accept</h4>
+                <div class="payments">
+                    <img src="./images/paypal.png" alt="">
+                    <img src="./images/mastercard.png" alt="">
+                    <img src="./images/visa.png" alt="">
+                    <img src="./images/amex.png" alt="">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-end">
+            © 2021 GreenShop. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="./js/main.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, easing: 'ease-in-out' });
+    </script>
+
+</body>
+
+</html>
